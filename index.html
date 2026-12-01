@@ -693,11 +693,11 @@
   var threat = {
     id: "T0",
     name: "Template Threat",
-    description: "This is a template threat. It is not a real threat.",
-    responses: [{
+    desc: "This is a template threat. It is not a real threat.",
+    response: [{
       id: "R0",
       name: "Template Response",
-      description: "This is a template response. It is not a real response."
+      desc: "This is a template response. It is not a real response."
     }],
     elements: ["C1", "P1"],
     taxonomyName: "Fake Taxonomy",
@@ -707,7 +707,7 @@
   };
 
   // then register that threat with the global ThreatModel object 
-  window.ThreatModel.registerThreat(threat);
+  window.ThreatModel.register(threat);
 
 })();  // Finish the Immediately Invoked Function Expression
 
@@ -753,6 +753,7 @@
   <script class="remove" src="threats/t6-correlation-by-overuse.js"></script>
   <script class="remove" src="threats/t7-correlation-by-data-exchange.js"></script>
   <script class="remove" src="threats/t8-spoofing-after-trust-on-first-use.js"></script>
+  <script class="remove" src="threats/t9-dos-from-dereferencing-cycles.js"></script>
 
   <script class="remove" src="threats/outline.js"></script>
 
