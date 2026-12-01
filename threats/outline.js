@@ -8,7 +8,7 @@
       {
         name: "Implementation Threats",
         id: "implementation-threats",
-        threats: [ "T2", "T3","T4","T5"]
+        threats: [ "T2", "T3","T4","T5", "T10"]
       },
       {
         name: "DID Threats",
